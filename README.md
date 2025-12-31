@@ -39,4 +39,4 @@
 - 📧 sundram.awasthi@gmail.com  
 - [GitHub](https://github.com/sundaramawasthi)
 
-<<img src="https://count.getloli.com/get/@sundaramawasthi.readme?theme=material&refresh=1" alt="Visitor Count" />
+![Repo Views](https://komarev.com/ghpvc/?username=sundaramawasthi&repo=sundramawasthi&label=Repo%20Views&color=blue)
