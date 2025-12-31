@@ -45,8 +45,7 @@
 - 🔹 **[IMG_SCANNER-Collegeproject](https://github.com/sundaramawasthi/IMG_SCANNER-Collegeproject)**  
   > Flutter app for scanning and enhancing images using camera & filters.
 
-- 🔹 **FRESHER** *(Private)*  
-  > Flutter project aimed at helping college students.
+
 
 ---
 
@@ -60,11 +59,8 @@
 - 🔹 **[Basti-ki-Pathshala](https://github.com/sundaramawasthi/Basti-ki-Pathshala)**  
   > Social-impact themed web project.
 
-- 🔹 **[Fresher_space-web](https://github.com/sundaramawasthi/Fresher_space-web)**  
-  > HTML-based web project for freshers.
 
-- 🔹 **POrtfolio** *(Private)*  
-  > Personal portfolio website.
+
 
 ---
 
@@ -79,7 +75,7 @@
 
 ## 📫 Connect with Me
 - 🔗 [LinkedIn](https://linkedin.com/in/sundram-awasthi-97603b20b)  
-- 📧 sundram.awasthi@gmail.com  
+- 📧 sundramjob@gmail.com  
 - 🐙 [GitHub](https://github.com/sundaramawasthi)
 
 ---
