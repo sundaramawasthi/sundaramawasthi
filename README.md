@@ -36,12 +36,16 @@ I am researching how AI can turn a person's own ideas, programs and solutions in
   <img src="https://skillicons.dev/icons?i=py,flutter,dart,git,github,html,css" alt="Python, Flutter, Dart, Git, GitHub, HTML, CSS"/>
 </p>
 
-Also: NumPy · Pandas · Matplotlib · SciPy · data analysis and statistics
+Also: SQL · Power BI · Tableau · NumPy · Pandas · Matplotlib · SciPy · data analysis and statistics
 
 ## 🎯 Now
 
 - Research work: reading the literature and shaping the research problem.
 - Deepening machine-learning fundamentals: models, evaluation and the maths behind them.
+
+## ✍️ Writing
+
+I write the newsletter [AI/ML Prerequisites Journey](https://www.linkedin.com/newsletters/ai-ml-prerequisites-journeyai-7411057843367411712/) on LinkedIn. Latest edition: [Does Yesterday's Rain Predict Tomorrow's? What 4 Years of Seattle Weather Taught Me About Data Analytics](https://www.linkedin.com/pulse/does-yesterdays-rain-predict-tomorrows-what-4-years-seattle-awasthi--lzksc/), a walkthrough of the [Data-analytics-project](https://github.com/sundaramawasthi/Data-analytics-project).
 
 ## 🔗 Find me
 
